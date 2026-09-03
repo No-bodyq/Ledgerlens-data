@@ -216,6 +216,8 @@ async def get_wallet_scores(
 
     from datetime import UTC, datetime
 
+import utils.transport
+import utils.session
     with _session_factory() as session:
         stmt = (
             select(RiskScoreRecord)
